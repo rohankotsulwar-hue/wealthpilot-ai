@@ -1,5 +1,5 @@
 
-const API_BASE_URL = "https://wealthpilot-ai-m71n.onrender.com";
+const API_BASE_URL = "https://wealthpilot-ai-m71n.onrender.com/api";
 
 export async function getFinanceData(token) {
   const response = await fetch(`${API_BASE_URL}/finance`, {
