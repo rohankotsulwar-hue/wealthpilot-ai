@@ -1,6 +1,6 @@
-# 💰 FinWise AI – Smart Personal Finance Assistant
+# 💰 wealthpilot-ai – Smart Personal Finance Assistant
 
-**FinWise AI** is an AI-powered personal finance management web application designed to help users track expenses, manage monthly budgets, monitor savings goals, and understand their financial habits.
+**wealthpilot-ai** is an AI-powered personal finance management web application designed to help users track expenses, manage monthly budgets, monitor savings goals, and understand their financial habits.
 
 It combines financial tracking tools with an AI assistant to provide useful financial insights and personalized savings recommendations through a clean, premium dark-themed dashboard.
 
@@ -49,7 +49,7 @@ It combines financial tracking tools with an AI assistant to provide useful fina
 
 ## 🎯 Project Objective
 
-The main objective of FinWise AI is to make personal finance management simpler, smarter, and more accessible. It helps users understand where their money goes, control unnecessary expenses, plan monthly budgets, and work towards their savings goals.
+The main objective of wealthpilot-ai is to make personal finance management simpler, smarter, and more accessible. It helps users understand where their money goes, control unnecessary expenses, plan monthly budgets, and work towards their savings goals.
 
 ## 🔐 Security & Data Management
 
@@ -70,4 +70,4 @@ The main objective of FinWise AI is to make personal finance management simpler,
 
 ---
 
-**FinWise AI – Track Smarter. Save Better. Live Financially Free.**
+**wealthpilot-ai – Track Smarter. Save Better. Live Financially Free.**
