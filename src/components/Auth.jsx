@@ -2,7 +2,7 @@
 import { useState } from "react";
 import { Wallet, Eye, EyeOff, Loader2 } from "lucide-react";
 
-const API_URL = "http://localhost:5000/api/auth";
+const API_URL = "https://wealthpilot-ai-m71n.onrender.com/api/auth";
 
 export default function Auth({ onAuthSuccess }) {
   const [isLogin, setIsLogin] = useState(true);
