@@ -1,16 +1,73 @@
-# React + Vite
+# 💰 FinWise AI – Smart Personal Finance Assistant
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+**FinWise AI** is an AI-powered personal finance management web application designed to help users track expenses, manage monthly budgets, monitor savings goals, and understand their financial habits.
 
-Currently, two official plugins are available:
+It combines financial tracking tools with an AI assistant to provide useful financial insights and personalized savings recommendations through a clean, premium dark-themed dashboard.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🚀 Key Features
 
-## React Compiler
+- **Dashboard:** View total income, expenses, savings, and financial summaries.
+- **Transaction Management:** Add, edit, delete, search, and filter income and expenses.
+- **Budget Management:** Create monthly budgets, track spending, and receive smart budget alerts.
+- **Savings Goals:** Set financial goals, track saved amounts, and monitor progress.
+- **Analytics & Reports:** Visualize spending patterns, category-wise expenses, and monthly financial performance.
+- **AI Financial Assistant:** Ask questions about your finances and receive contextual financial guidance using Groq AI.
+- **Smart Financial Insights:** Get spending analysis and personalized savings recommendations.
+- **Monthly Financial Summary:** Generate summaries of income, expenses, savings, and savings rate.
+- **PDF & CSV Export:** Download monthly financial reports and transaction records.
+- **Data Backup & Restore:** Export and restore financial data using JSON backups.
+- **User Authentication:** Registration and login with JWT authentication.
+- **Cloud Database:** Store user financial information in MongoDB Atlas.
+- **Personalized Settings:** Manage currency display, theme, and notification preferences.
+- **Responsive Design:** Access the application on desktop, tablet, and mobile devices.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🛠️ Technology Stack
 
-## Expanding the Oxlint configuration
+### Frontend
+- React.js
+- Vite
+- Tailwind CSS
+- Recharts
+- Lucide React
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+### Backend
+- Node.js
+- Express.js
+- REST API
+- JWT Authentication
+
+### Database
+- MongoDB Atlas
+- Mongoose
+
+### AI Integration
+- Groq AI API
+
+### Additional Libraries
+- jsPDF
+- jsPDF-AutoTable
+
+## 🎯 Project Objective
+
+The main objective of FinWise AI is to make personal finance management simpler, smarter, and more accessible. It helps users understand where their money goes, control unnecessary expenses, plan monthly budgets, and work towards their savings goals.
+
+## 🔐 Security & Data Management
+
+- JWT-based user authentication.
+- User-specific financial data storage.
+- Protected finance and AI API routes.
+- Environment variables for sensitive configuration.
+- Rate limiting for authentication endpoints.
+- JSON backup and restore functionality.
+
+## 🌟 Future Scope
+
+- Advanced AI-powered financial predictions.
+- More detailed financial analytics.
+- Automated savings suggestions.
+- Integration with banking and financial services.
+- Improved financial planning tools.
+
+---
+
+**FinWise AI – Track Smarter. Save Better. Live Financially Free.**
